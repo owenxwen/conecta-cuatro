@@ -27,4 +27,5 @@ if accion_del_jugador_1 == accion_del_jugador_2:
     print("|"+casilla9+"|"+casilla10+"|"+casilla11 +"|"+ casilla12+"|")
     print("|"+casilla13+"|"+casilla14+"|"+casilla15 +"|"+ casilla16+"|")
 else:
-    print ("try again")
+    print ("intenta de nuevo")
+    
