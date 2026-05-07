@@ -1,22 +1,31 @@
-
-
 print("Bienvenido a nuestro increible y divertidisimo juego super innovador")
 print("Por favor jugadores, a continuacion ingresen sus nombres")
 
-jugador_1 = str(input())
+jugador_1 = str(input("jugador 1:"))
 #Se verifica que los nombres ingresados sean validos 
 while jugador_1 == "":
     print("ERROR, el jugador 1 no ingreso un nombre valido, por favor intente de nuevo")
     jugador_1 = str(input())
 
     
-jugador_2 = str(input())
+jugador_2 = str(input("jugador 2:"))
 while jugador_2 == "":
     print("ERROR, el jugador 2 no ingreso un nombre valido, por favor intente de nuevo")
     jugador_2 = str(input())
 
+print("Por favor, a continuacion, ingresen el numero de filas que conformarán el tablero de juego")
 
+filas = int(input("filas:"))
+while filas < 3 or filas== None :
+    print("ERROR, el numero de filas debe ser mayor que 3, intentelo de nuevo")
+    filas = int(input())
 
+print("Por favor, a continuacion, ingresen el numero de columnas que conformarán el tablero de juego")
+
+columnas = int(input("columnas:"))
+while columnas < 3 or columnas == None :
+    print("ERROR, el numero de columnas debe ser mayor que 3, intentelo de nuevo")
+    columnas = int(input())
 print ("¡El juego ha comenzado!")
 
 casilla1 = "-"
